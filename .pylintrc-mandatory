@@ -89,7 +89,7 @@ enable=anomalous-backslash-in-string,
     website-manifest-key-not-valid-uri,
     xml-attribute-translatable,
     xml-deprecated-qweb-directive,
-    xml-deprecated-tree-attribute,
+    xml-deprecated-list-attribute,
     external-request-timeout
 
 [REPORTS]

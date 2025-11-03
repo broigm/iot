@@ -236,7 +236,7 @@ msgid "Result"
 msgstr ""
 
 #. module: iot
-#: model_terms:ir.ui.view,arch_db:iot.iot_device_action_tree
+#: model_terms:ir.ui.view,arch_db:iot.iot_device_action_list
 msgid "Run"
 msgstr ""
 

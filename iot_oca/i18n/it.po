@@ -353,7 +353,7 @@ msgid "Result"
 msgstr "Risultato"
 
 #. module: iot_oca
-#: model_terms:ir.ui.view,arch_db:iot_oca.iot_device_action_tree
+#: model_terms:ir.ui.view,arch_db:iot_oca.iot_device_action_list
 msgid "Run"
 msgstr "Esegui"
 
